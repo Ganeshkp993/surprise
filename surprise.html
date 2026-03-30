@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: Arial;
+      flex-direction: column;
+    }
+
+    .box {
+      width: 160px;
+      height: 160px;
+      background: #ff4d6d;
+      border-radius: 15px;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .box:hover {
+      transform: scale(1.1);
+    }
+
+    .message {
+      display: none;
+      font-size: 28px;
+      color: #fff;
+      margin-top: 20px;
+      text-align: center;
+      font-weight: bold;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<div class="box" onclick="openBox()">Open 🎁</div>
+
+<div class="message" id="msg">
+  Sorry Radhu babe 💖
+</div>
+
+<audio id="music" loop>
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav" type="audio/wav">
+</audio>
+
+<script>
+  function openBox() {
+    document.querySelector('.box').style.display = 'none';
+    document.getElementById('msg').style.display = 'block';
+    document.getElementById('music').play();
+  }
+</script>
+
+</body>
+</html>
